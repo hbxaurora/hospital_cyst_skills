@@ -1,0 +1,33 @@
+{
+  "case_id": "x",
+  "image_interpretable": true,
+  "clinical": {
+    "age": 38,
+    "prior_jaw_surgery": false,
+    "lip_numbness": false,
+    "rapid_growth": false
+  },
+  "lesions": [
+    {
+      "lesion_id": "L1",
+      "class": "radicular_cyst",
+      "confidence": 0.31,
+      "solidity": 0.95,
+      "jaw": "maxilla",
+      "related_teeth_fdi": [
+        11
+      ],
+      "rc_position": "apical",
+      "edentulous_site": false,
+      "max_diameter_mm": 8.0,
+      "distance_to_sinus_mm": 9.0,
+      "vlm_flags": [],
+      "clinical": {
+        "pulp_vitality": "negative",
+        "tooth_restorable": true,
+        "prior_rct": false,
+        "symptomatic": false
+      }
+    }
+  ]
+}

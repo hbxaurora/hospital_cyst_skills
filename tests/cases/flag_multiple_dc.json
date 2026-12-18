@@ -1,0 +1,48 @@
+{
+  "case_id": "x",
+  "image_interpretable": true,
+  "clinical": {
+    "age": 38,
+    "prior_jaw_surgery": false,
+    "lip_numbness": false,
+    "rapid_growth": false
+  },
+  "lesions": [
+    {
+      "lesion_id": "L2",
+      "class": "dentigerous_cyst",
+      "confidence": 0.88,
+      "solidity": 0.93,
+      "jaw": "mandible",
+      "related_teeth_fdi": [
+        38
+      ],
+      "enclosed_tooth_type": "third_molar",
+      "unerupted_crown_enclosed": true,
+      "cej_offset_px": 5,
+      "max_diameter_mm": 18.0,
+      "pericoronal_width_mm": 7.0,
+      "distance_to_canal_mm": 5.0,
+      "vlm_flags": [],
+      "clinical": {}
+    },
+    {
+      "lesion_id": "L3",
+      "class": "dentigerous_cyst",
+      "confidence": 0.88,
+      "solidity": 0.93,
+      "jaw": "mandible",
+      "related_teeth_fdi": [
+        48
+      ],
+      "enclosed_tooth_type": "third_molar",
+      "unerupted_crown_enclosed": true,
+      "cej_offset_px": 5,
+      "max_diameter_mm": 18.0,
+      "pericoronal_width_mm": 7.0,
+      "distance_to_canal_mm": 5.0,
+      "vlm_flags": [],
+      "clinical": {}
+    }
+  ]
+}

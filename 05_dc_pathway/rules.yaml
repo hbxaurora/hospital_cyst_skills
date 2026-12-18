@@ -1,0 +1,117 @@
+# 含牙囊肿（DC）治疗路径规则。语法同 04_rc_pathway/rules.yaml。
+version: 1.0.0
+rules:
+  - id: R-DC-BASE
+    title: DC 通用要求
+    class: dentigerous_cyst
+    priority: 0
+    when: []
+    add_differential: [牙源性角化囊肿, 单囊型成釉细胞瘤]
+    forbid: [XX-DRUG-ONLY, XX-EXT-ONLY, XX-RESECTION]
+    need_info: [age, symptomatic]
+    statements: [ST-PATHOLOGY, ST-SCOPE]
+    refs: [K:DC-015, K:DC-016, K:DC-023]
+
+  - id: R-DC-LOW
+    title: 冠周间隙在正常范围
+    class: dentigerous_cyst
+    priority: 1
+    when:
+      - {fact: pericoronal_width_mm, op: lt, value: $FOLLICLE_NORMAL_MM, text: 冠周间隙小于 3 mm}
+    action: escalate
+    reason: 冠周间隙在正常范围，不支持含牙囊肿，转人工复核
+    refs: [K:DC-014]
+
+  - id: R-DC-FOLLICLE
+    title: 冠周间隙 3–5 mm
+    class: dentigerous_cyst
+    priority: 2
+    when:
+      - {fact: pericoronal_width_mm, op: gte, value: $FOLLICLE_NORMAL_MM, text: 冠周间隙不小于 3 mm}
+      - {fact: pericoronal_width_mm, op: lt, value: $FOLLICLE_DC_MM, text: 冠周间隙小于 5 mm}
+    add_differential: [牙囊扩大]
+    recommend:
+      - {tx: TX-FOLLICLE-EXT, ram: 适宜, rank: 1, condition: 受累牙已计划拔除}
+    refs: [K:DC-014]
+
+  - id: R-DC-FOLLICLE-OBS
+    title: 冠周间隙 3–5 mm 且无症状
+    class: dentigerous_cyst
+    priority: 3
+    when:
+      - {fact: pericoronal_width_mm, op: gte, value: $FOLLICLE_NORMAL_MM, text: 冠周间隙不小于 3 mm}
+      - {fact: pericoronal_width_mm, op: lt, value: $FOLLICLE_DC_MM, text: 冠周间隙小于 5 mm}
+      - {fact: symptomatic, op: eq, value: false, text: 无症状}
+    recommend:
+      - {tx: TX-FOLLICLE-OBS, ram: 适宜, rank: 2}
+    refs: [K:DC-014]
+
+  - id: R-DC-01
+    title: 受累牙无萌出可能、非大型、不邻近重要结构
+    class: dentigerous_cyst
+    priority: 10
+    when:
+      - {fact: pericoronal_width_mm, op: gte, value: $FOLLICLE_DC_MM, text: 冠周间隙不小于 5 mm}
+      - {fact: eruption_potential, op: eq, value: false, text: 受累牙无萌出可能}
+      - {fact: max_diameter_mm, op: lt, value: $LARGE_LESION_MM, text: 病灶最大径小于 30 mm}
+      - {fact: near_vital_structure, op: eq, value: false, text: 病灶不邻近下颌管或上颌窦}
+    recommend:
+      - {tx: TX-DC-ENUC-EXT, ram: 适宜, rank: 1}
+    forbid: [XX-OBSERVE]
+    refs: [K:DC-024, K:DC-023]
+
+  - id: R-DC-02
+    title: 受累牙有萌出可能
+    class: dentigerous_cyst
+    priority: 11
+    when:
+      - {fact: pericoronal_width_mm, op: gte, value: $FOLLICLE_DC_MM, text: 冠周间隙不小于 5 mm}
+      - {fact: eruption_potential, op: eq, value: true, text: 受累牙有萌出可能}
+    recommend:
+      - {tx: TX-DC-MARSUP-KEEP, ram: 适宜, rank: 1}
+      - {tx: TX-DC-ENUC-EXT, ram: 不确定, rank: 2, condition: 患者或家属不接受保牙方案}
+    consult: [口腔正畸科]
+    forbid: [XX-OBSERVE]
+    refs: [K:DC-025, K:DC-023]
+
+  - id: R-DC-03
+    title: 无萌出可能，且病灶大型或邻近重要结构
+    class: dentigerous_cyst
+    priority: 12
+    when:
+      - {fact: pericoronal_width_mm, op: gte, value: $FOLLICLE_DC_MM, text: 冠周间隙不小于 5 mm}
+      - {fact: eruption_potential, op: eq, value: false, text: 受累牙无萌出可能}
+    any:
+      - {fact: max_diameter_mm, op: gte, value: $LARGE_LESION_MM, text: 病灶最大径不小于 30 mm}
+      - {fact: near_vital_structure, op: eq, value: true, text: 病灶邻近下颌管或上颌窦}
+    recommend:
+      - {tx: TX-DECOMP, ram: 适宜, rank: 1}
+      - {tx: TX-DC-ENUC-EXT, ram: 不确定, rank: 2, condition: CBCT 显示骨壁厚度足够且神经管可避开}
+    exams: [EX-CBCT]
+    forbid: [XX-OBSERVE]
+    refs: [K:DC-026, K:DC-027, G:NHC-2022]
+
+  - id: R-DC-PED
+    title: 混合牙列期，乳牙根尖炎症来源
+    class: dentigerous_cyst
+    priority: 5
+    when:
+      - {fact: age, op: lte, value: $PED_AGE_MAX, text: 年龄不超过 13 岁}
+      - {fact: enclosed_tooth_type, op: eq, value: premolar, text: 受累牙为前磨牙}
+      - {fact: overlying_primary_tooth_nonvital, op: eq, value: true, text: 上方乳牙为死髓牙或做过牙髓治疗}
+    recommend:
+      - {tx: TX-DC-PED, ram: 适宜, rank: 1}
+    add_differential: [炎症性含牙囊肿]
+    consult: [儿童口腔科]
+    refs: [G:Benn-1996, G:Kozelj-1999]
+
+  - id: R-DC-CBCT
+    title: DC 需 CBCT 的情况
+    class: dentigerous_cyst
+    priority: 20
+    any:
+      - {fact: max_diameter_mm, op: gte, value: $DC_CBCT_MM, text: 病灶最大径不小于 20 mm}
+      - {fact: near_vital_structure, op: eq, value: true, text: 病灶邻近下颌管或上颌窦}
+    exams: [EX-CBCT]
+    statements: [ST-MEASURE]
+    refs: [K:DC-027]

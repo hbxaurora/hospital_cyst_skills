@@ -1,0 +1,22 @@
+# G 层来源。规则 refs 中的 G:编号 对应这里的条目。
+- id: G:NHC-2022
+  title: "国家卫生健康委员会办公厅. 牙源性颌骨囊肿诊疗指南（2022年版）. 国卫办医函〔2022〕339号附件, 2022-09-30"
+  used_for: "术式分类（摘除、开窗减压）、复查间隔"
+- id: G:NHC-AM-2022
+  title: "国家卫生健康委员会办公厅. 成釉细胞瘤诊疗指南（2022年版）. 国卫办医函〔2022〕339号附件, 2022-09-30"
+  used_for: "成釉细胞瘤影像特征，红旗征象"
+- id: G:ESE-2023
+  title: "Duncan HF, et al. Treatment of pulpal and apical disease: the ESE S3-level clinical practice guideline. Int Endod J, 2023, 56(Suppl 3):238-295. doi:10.1111/iej.13974"
+  used_for: "根尖周炎以非手术根管治疗为首选；根尖手术用于非手术治疗或再治疗不可行时"
+- id: G:OKC-2022
+  title: "刘冰, 何悦, 彭歆, 等. 牙源性角化囊肿诊疗中国专家共识. 中国口腔颌面外科杂志, 2022, 20(3):209-218. doi:10.19438/j.cjoms.2022.03.001"
+  used_for: "牙源性角化囊肿的影像特征与升级处理"
+- id: G:T/CHSA-008-2020
+  title: "中华口腔医学会. 牙体牙髓病诊疗中口腔放射学的应用指南（T/CHSA 008—2020）"
+  used_for: "RC 路径中的 CBCT 指征"
+- id: G:Benn-1996
+  title: "Benn A, Altini M. Dentigerous cysts of inflammatory origin: a clinicopathologic study. Oral Surg Oral Med Oral Pathol Oral Radiol Endod, 1996, 81(2):203-209"
+  used_for: "乳牙根尖炎症来源的炎症性含牙囊肿"
+- id: G:Kozelj-1999
+  title: "Koželj V, Sotošek B. Inflammatory dentigerous cysts of children treated by tooth extraction and decompression. Br Dent J, 1999, 187(11):587-590"
+  used_for: "拔除乳牙加开窗减压保留继承恒牙"

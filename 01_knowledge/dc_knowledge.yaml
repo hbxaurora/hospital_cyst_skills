@@ -1,0 +1,315 @@
+# DC 知识条目（K 层）。来源：本院资料 DC AI 版；已统一术语、改为正式出处、增加适用阶段字段。
+# stage：影像 = 影像报告阶段可用；治疗 = 治疗建议阶段可用；全部 = 各阶段可用；病理 = 仅病理阶段可用。
+- chunk_id: DC-001
+  layer: K
+  module: 分类
+  stage: 全部
+  text_zh: 含牙囊肿属于颌骨囊肿范畴，在现代牙源性病变分类中归入发育性牙源性囊肿。
+  text_en: Dentigerous cyst is categorized among jaw cysts and developmental odontogenic cysts in contemporary odontogenic lesion classification.
+  source:
+  - WHO 2022 头颈肿瘤分类（第5版）, pp.579-580
+  - Peterson 口腔颌面外科学 第4版, pp.895-897
+  verified_by: null
+  verified_date: null
+- chunk_id: DC-002
+  layer: K
+  module: 推荐名称
+  stage: 全部
+  text_zh: 推荐英文名称为 dentigerous cyst；本知识库对应中文名称为“含牙囊肿”。
+  text_en: 'Preferred English term: dentigerous cyst. The Chinese term used here is 含牙囊肿.'
+  source:
+  - WHO 2022 头颈肿瘤分类（第5版）, pp.579-580
+  - Neville 口腔颌面病理学 第5版, pp.686-687
+  - Peterson 口腔颌面外科学 第4版, pp.895-897
+  verified_by: null
+  verified_date: null
+- chunk_id: DC-003
+  layer: K
+  module: 定义
+  stage: 全部
+  text_zh: 含牙囊肿是一种发育性牙源性囊肿，与未萌出牙牙冠相关。
+  text_en: A dentigerous cyst is a developmental odontogenic cyst that forms in relation to the crown of an unerupted tooth.
+  source:
+  - WHO 2022 头颈肿瘤分类（第5版）, pp.579-580
+  - Neville 口腔颌面病理学 第5版, pp.686-687
+  - Peterson 口腔颌面外科学 第4版, pp.895-897
+  verified_by: null
+  verified_date: null
+- chunk_id: DC-004
+  layer: K
+  module: 病因机制
+  stage: 全部
+  text_zh: 该病变通常被认为由缩余釉上皮与牙冠之间液体积聚形成。
+  text_en: The lesion is understood to arise from fluid accumulation between reduced enamel epithelium and the tooth crown.
+  source:
+  - WHO 2022 头颈肿瘤分类（第5版）, pp.579-580
+  verified_by: null
+  verified_date: null
+- chunk_id: DC-005
+  layer: K
+  module: 分子病理提示
+  stage: 病理
+  text_zh: WHO 分类指出，含牙囊肿目前无具有临床诊断意义的分子病理指标；与成釉细胞瘤相关的 BRAF p.V600E 突变不是含牙囊肿的特征。
+  text_en: Uploaded WHO material states that diagnostic molecular pathology is not established for dentigerous cyst, and BRAF p.V600E mutations typical of ameloblastoma are not a feature of dentigerous
+    cyst.
+  source:
+  - WHO 2022 头颈肿瘤分类（第5版）, pp.579-580
+  verified_by: null
+  verified_date: null
+- chunk_id: DC-006
+  layer: K
+  module: 相关牙位
+  stage: 全部
+  text_zh: 含牙囊肿常与阻生或未萌出牙相关，以下颌第三磨牙较常见；其他常见相关牙包括上颌第三磨牙、上颌尖牙和下颌第二前磨牙。
+  text_en: Dentigerous cysts are commonly associated with impacted or unerupted teeth, especially mandibular third molars; other common associations include maxillary third molars, maxillary canines, and
+    mandibular second premolars.
+  source:
+  - Peterson 口腔颌面外科学 第4版, pp.895-897
+  verified_by: null
+  verified_date: null
+- chunk_id: DC-007
+  layer: K
+  module: 年龄与人群
+  stage: 全部
+  text_zh: Peterson 描述其年龄范围较广，较多见于年轻患者，尤其10-30岁年龄段；可见轻度男性倾向。
+  text_en: Uploaded Peterson material describes a wide age range, with many cases seen in younger patients, especially the 10- to 30-year age range; slight male predilection is noted.
+  source:
+  - Peterson 口腔颌面外科学 第4版, pp.895-897
+  verified_by: null
+  verified_date: null
+- chunk_id: DC-008
+  layer: K
+  module: 临床表现
+  stage: 全部
+  text_zh: 许多含牙囊肿体积较小且无症状，常在常规影像检查中偶然发现。较大病变可造成无痛性骨膨隆；继发感染时可出现症状。
+  text_en: Many dentigerous cysts are small and asymptomatic, often discovered incidentally on routine radiographs. Larger lesions may cause painless bony expansion; symptoms may occur if secondarily infected.
+  source:
+  - Peterson 口腔颌面外科学 第4版, pp.895-897
+  verified_by: null
+  verified_date: null
+- chunk_id: DC-009
+  layer: K
+  module: 基本影像表现
+  stage: 影像
+  text_zh: 典型影像表现为围绕未萌出牙牙冠的边界清楚单房透射影，常可见硬化性或皮质化边缘。
+  text_en: The typical radiographic appearance is a well-defined unilocular radiolucency around the crown of an unerupted tooth, often with a sclerotic or corticated border.
+  source:
+  - WHO 2022 头颈肿瘤分类（第5版）, pp.579-580
+  - Neville 口腔颌面病理学 第5版, pp.686-687
+  - Peterson 口腔颌面外科学 第4版, pp.895-897
+  verified_by: null
+  verified_date: null
+- chunk_id: DC-010
+  layer: K
+  module: 釉牙骨质界线索
+  stage: 影像
+  text_zh: 关键诊断关系是囊壁/上皮衬里与受累未萌出牙的釉牙骨质界相连。
+  text_en: A key diagnostic relationship is attachment of the cyst wall/lining to the cementoenamel junction of the involved unerupted tooth.
+  source:
+  - WHO 2022 头颈肿瘤分类（第5版）, pp.579-580
+  verified_by: null
+  verified_date: null
+- chunk_id: DC-011
+  layer: K
+  module: 大病变影响
+  stage: 影像
+  text_zh: 大型含牙囊肿可使受累牙发生移位，也可导致邻牙移位或牙根吸收。
+  text_en: Large dentigerous cysts may displace the involved tooth and can be associated with displacement or root resorption of adjacent teeth.
+  source:
+  - Neville 口腔颌面病理学 第5版, pp.686-687
+  verified_by: null
+  verified_date: null
+- chunk_id: DC-012
+  layer: K
+  module: 影像类型
+  stage: 影像
+  text_zh: Neville 与 Peterson 描述了含牙囊肿与未萌出牙之间的中央型、侧方型和环绕型影像关系。
+  text_en: Uploaded Neville/Peterson material describes central, lateral, and circumferential radiographic relationships between the cystic space and the unerupted tooth.
+  source:
+  - Neville 口腔颌面病理学 第5版, pp.686-687
+  - Peterson 口腔颌面外科学 第4版, pp.895-897
+  verified_by: null
+  verified_date: null
+- chunk_id: DC-013
+  layer: K
+  module: 多房样表现提示
+  stage: 影像
+  text_zh: 大型病变可因透射区内残留骨小梁而呈现“多房样”外观，但在未证实其他病变前，一般仍应理解为单房囊性过程。
+  text_en: A large lesion may appear multilocular because residual trabeculae remain inside the radiolucent area, but the lesion is generally treated conceptually as a unilocular cystic process unless other
+    pathology is proven.
+  source:
+  - Peterson 口腔颌面外科学 第4版, pp.895-897
+  verified_by: null
+  verified_date: null
+- chunk_id: DC-014
+  layer: K
+  module: 小病变与牙囊扩大鉴别限制
+  stage: 影像
+  text_zh: 较小的冠周透射影仅凭影像或显微形态可能难以与牙囊扩大区分；临床上更重要的是排除更重要的病变。
+  text_en: Small pericoronal radiolucencies may be difficult to distinguish from an enlarged dental follicle by imaging or microscopy alone; exclusion of more significant disease is clinically important.
+  source:
+  - Neville 口腔颌面病理学 第5版, pp.686-687
+  verified_by: null
+  verified_date: null
+- chunk_id: DC-015
+  layer: K
+  module: 影像非绝对诊断
+  stage: 影像
+  text_zh: 影像表现可强烈提示含牙囊肿，但不能作为绝对诊断依据，因为其他牙源性病变也可表现为类似冠周透射影。
+  text_en: Radiographic findings can strongly suggest dentigerous cyst, but they are not fully diagnostic because other odontogenic lesions may mimic a pericoronal radiolucency.
+  source:
+  - Neville 口腔颌面病理学 第5版, pp.686-687
+  verified_by: null
+  verified_date: null
+- chunk_id: DC-016
+  layer: K
+  module: 主要影像相似病变
+  stage: 影像
+  text_zh: 重要影像相似病变包括牙源性角化囊肿和单囊型成釉细胞瘤；其他牙源性和非牙源性病变也可出现类似表现。
+  text_en: Important mimics include odontogenic keratocyst and unicystic ameloblastoma; other odontogenic and non-odontogenic lesions can also resemble dentigerous cyst radiographically.
+  source:
+  - Neville 口腔颌面病理学 第5版, pp.686-687
+  - Peterson 口腔颌面外科学 第4版, pp.895-897
+  verified_by: null
+  verified_date: null
+- chunk_id: DC-017
+  layer: K
+  module: 非炎症性组织学
+  stage: 病理
+  text_zh: 非炎症性病变中，上皮衬里通常较薄且非角化；纤维囊壁可较疏松或呈黏液样，并可见少量牙源性上皮残余。
+  text_en: In non-inflamed lesions, the lining is typically thin and non-keratinized, and the fibrous wall may be loose or myxoid with occasional odontogenic epithelial rests.
+  source:
+  - WHO 2022 头颈肿瘤分类（第5版）, pp.579-580
+  - Neville 口腔颌面病理学 第5版, pp.686-687
+  verified_by: null
+  verified_date: null
+- chunk_id: DC-018
+  layer: K
+  module: 炎症性组织学
+  stage: 病理
+  text_zh: 炎症性含牙囊肿可出现上皮增生和上皮钉突形成，较胶原化的囊壁内可见炎细胞浸润。
+  text_en: Inflamed dentigerous cysts may show epithelial hyperplasia and rete ridge formation, with inflammatory infiltrate in a more collagenized wall.
+  source:
+  - WHO 2022 头颈肿瘤分类（第5版）, pp.579-580
+  - Neville 口腔颌面病理学 第5版, pp.686-687
+  - Peterson 口腔颌面外科学 第4版, pp.895-897
+  verified_by: null
+  verified_date: null
+- chunk_id: DC-019
+  layer: K
+  module: 化生细胞
+  stage: 病理
+  text_zh: 上皮衬里或囊壁中可见黏液细胞、纤毛/柱状细胞或皮脂样成分；这些表现应结合整体背景解读，不能单独视为恶性诊断依据。
+  text_en: Mucous, ciliated, columnar, or sebaceous-type elements may be encountered in the epithelial lining or wall; these should be interpreted in context rather than treated as diagnostic of malignancy
+    by themselves.
+  source:
+  - WHO 2022 头颈肿瘤分类（第5版）, pp.579-580
+  - Neville 口腔颌面病理学 第5版, pp.686-687
+  verified_by: null
+  verified_date: null
+- chunk_id: DC-020
+  layer: K
+  module: 炎症性病变与根尖周囊肿相似
+  stage: 病理
+  text_zh: 发生炎症时，含牙囊肿的上皮和囊壁改变在组织学上可类似根尖周囊肿。
+  text_en: When inflamed, the epithelial and wall changes of dentigerous cyst may resemble radicular cyst histopathologically.
+  source:
+  - WHO 2022 头颈肿瘤分类（第5版）, pp.579-580
+  verified_by: null
+  verified_date: null
+- chunk_id: DC-021
+  layer: K
+  module: 核心诊断依据
+  stage: 全部
+  text_zh: 最强的综合诊断依据是：边界清楚的透射影与未萌出牙牙冠相关，并且囊壁附着于釉牙骨质界。
+  text_en: The strongest combined diagnostic clue is a well-defined radiolucency associated with the crown of an unerupted tooth and cyst attachment at the cementoenamel junction.
+  source:
+  - WHO 2022 头颈肿瘤分类（第5版）, pp.579-580
+  verified_by: null
+  verified_date: null
+- chunk_id: DC-022
+  layer: K
+  module: 大体提示
+  stage: 病理
+  text_zh: 大体检查可见与拔除牙相关的囊壁；拔牙后原有牙冠-囊肿关系可能被破坏，但釉牙骨质界附近可残留囊壁组织。
+  text_en: Gross examination may show a cystic wall associated with an extracted tooth; the original tooth-crown relationship may be disrupted after extraction, but tissue tags may remain near the CEJ.
+  source:
+  - WHO 2022 头颈肿瘤分类（第5版）, pp.579-580
+  verified_by: null
+  verified_date: null
+- chunk_id: DC-023
+  layer: K
+  module: 病理检查必要性
+  stage: 治疗
+  text_zh: 由于类似透射影可能代表其他囊肿或牙源性肿瘤，手术摘除或开窗减压时取得的组织应送组织病理学确认。
+  text_en: Because similar radiolucencies may represent other cysts or odontogenic tumors, surgically removed or marsupialized tissue should be submitted for histopathologic confirmation.
+  source:
+  - Neville 口腔颌面病理学 第5版, pp.686-687
+  - Peterson 口腔颌面外科学 第4版, pp.895-897
+  verified_by: null
+  verified_date: null
+- chunk_id: DC-024
+  layer: K
+  module: 标准治疗原则
+  stage: 治疗
+  text_zh: 常规治疗通常为囊肿摘除，并在不计划保留相关未萌出牙时一并去除该牙。
+  text_en: Common management is enucleation of the cyst with removal of the associated unerupted tooth when preservation is not planned.
+  source:
+  - Neville 口腔颌面病理学 第5版, pp.686-687
+  - Peterson 口腔颌面外科学 第4版, pp.895-897
+  verified_by: null
+  verified_date: null
+- chunk_id: DC-025
+  layer: K
+  module: 保牙可能
+  stage: 治疗
+  text_zh: 如受累牙具有萌出可能，可考虑部分去除囊壁并保留牙齿，常需配合正畸牵引或辅助萌出。
+  text_en: If eruption of the involved tooth is clinically feasible, partial cyst removal with tooth preservation may be considered, often requiring orthodontic assistance.
+  source:
+  - Neville 口腔颌面病理学 第5版, pp.686-687
+  verified_by: null
+  verified_date: null
+- chunk_id: DC-026
+  layer: K
+  module: 大型病变处理
+  stage: 治疗
+  text_zh: 大型含牙囊肿可先行开窗或减压，再二期处理；尤其适用于直接摘除可能增加神经损伤或下颌骨病理性骨折风险的情况。
+  text_en: Large dentigerous cysts may be managed by marsupialization or decompression before definitive removal, especially when immediate enucleation risks nerve injury or mandibular fracture.
+  source:
+  - Neville 口腔颌面病理学 第5版, pp.686-687
+  - Peterson 口腔颌面外科学 第4版, pp.895-897
+  verified_by: null
+  verified_date: null
+- chunk_id: DC-027
+  layer: K
+  module: 邻近神经处理
+  stage: 治疗
+  text_zh: 当牙根与下牙槽神经血管束关系密切时，可根据外科判断采用降低神经损伤风险的处理策略。
+  text_en: When tooth roots are close to the inferior alveolar neurovascular bundle, a strategy that reduces neural injury risk may be considered according to surgical judgement.
+  source:
+  - Neville 口腔颌面病理学 第5版, pp.686-687
+  verified_by: null
+  verified_date: null
+- chunk_id: DC-028
+  layer: K
+  module: 预后
+  stage: 治疗
+  text_zh: 大多数含牙囊肿在完整处理后预后良好；文献认为复发不常见或罕见。
+  text_en: Most dentigerous cysts have an excellent prognosis after complete removal; recurrence is uncommon or rare in the literature.
+  source:
+  - WHO 2022 头颈肿瘤分类（第5版）, pp.579-580
+  - Neville 口腔颌面病理学 第5版, pp.686-687
+  - Peterson 口腔颌面外科学 第4版, pp.895-897
+  verified_by: null
+  verified_date: null
+- chunk_id: DC-029
+  layer: K
+  module: 罕见并发问题
+  stage: 治疗
+  text_zh: 含牙囊肿衬里相关的肿瘤性改变虽罕见但有报道；这也是强调组织病理检查的重要原因之一。
+  text_en: Rare epithelial-associated neoplastic change has been reported in relation to dentigerous cysts; this is one reason histopathologic examination is emphasized.
+  source:
+  - Neville 口腔颌面病理学 第5版, pp.686-687
+  - Peterson 口腔颌面外科学 第4版, pp.895-897
+  verified_by: null
+  verified_date: null

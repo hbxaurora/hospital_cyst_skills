@@ -1,0 +1,46 @@
+# 处理方案、检查、复查方案和固定语句的目录。
+# 规则只引用这里的编号；报告只使用这里的中文名称。
+treatments:
+  TX-RC-RCT:          {name: 根管治疗，按 FU-RCT 复查, pathology: false, followup: FU-RCT}
+  TX-RC-RETX:         {name: 根管再治疗，按 FU-RCT 复查, pathology: false, followup: FU-RCT}
+  TX-RC-APSURG:       {name: 显微根尖手术（根尖切除、倒预备、倒充填）并刮除根尖病变, pathology: true, followup: FU-SURG}
+  TX-RC-RCT-ENUC:     {name: 先完成根管治疗，再行囊肿摘除术并切除受累牙根尖, pathology: true, followup: FU-SURG}
+  TX-RC-EXT-ENUC:     {name: 拔除患牙并行囊肿摘除术, pathology: true, followup: FU-SURG}
+  TX-RC-OBSERVE:      {name: 维持现有根管治疗，按 FU-RCT 复查愈合情况, pathology: false, followup: FU-RCT}
+  TX-RESIDUAL-ENUC:   {name: 残余囊肿摘除术, pathology: true, followup: FU-SURG}
+  TX-DECOMP:          {name: 开窗减压术，囊腔缩小后二期行囊肿摘除术, pathology: true, followup: FU-DECOMP}
+  TX-RC-DECOMP:       {name: 患牙根管治疗，同期开窗减压，囊腔缩小后二期摘除囊肿并切除受累牙根尖, pathology: true, followup: FU-DECOMP}
+  TX-DC-ENUC-EXT:     {name: 囊肿摘除术并拔除受累牙, pathology: true, followup: FU-SURG}
+  TX-DC-MARSUP-KEEP:  {name: 开窗减压术保留受累牙，观察萌出，必要时正畸牵引, pathology: true, followup: FU-ERUPT}
+  TX-DC-PED:          {name: 拔除病因乳牙并行开窗减压术，观察继承恒牙萌出, pathology: true, followup: FU-ERUPT}
+  TX-FOLLICLE-OBS:    {name: 全景片复查观察冠周间隙变化, pathology: false, followup: FU-FOLLICLE}
+  TX-FOLLICLE-EXT:    {name: 拔除受累牙并完整去除牙囊组织, pathology: true, followup: FU-SURG}
+
+# 禁用方案：规则引擎按条件加入禁用清单，校验器拒绝含禁用方案的报告。
+forbidden:
+  XX-DRUG-ONLY:       {name: 仅药物治疗, reason: 不去除病因和囊壁}
+  XX-EXT-ONLY:        {name: 仅拔牙、不刮除或摘除病变, reason: 可残留或形成残余囊肿（RC-027）}
+  XX-OBSERVE:         {name: 不处理病因的单纯观察, reason: 囊肿持续扩大（RC-007、DC-011）}
+  XX-RCT-VITAL:       {name: 对活髓牙行根管治疗, reason: 活髓牙根尖透射影需先排除牙骨质-骨结构不良（RC-022）}
+  XX-RESECTION:       {name: 颌骨切除术, reason: 只用于病理证实的侵袭性病变}
+
+exams:
+  EX-PULP:    冷测和电活力测试：患牙及病灶范围内全部邻牙
+  EX-PERIO:   牙周探诊：病灶相关牙
+  EX-PA:      根尖片：患牙
+  EX-CBCT:    CBCT：病灶三维范围、骨壁厚度、与下颌管或上颌窦的关系
+  EX-ASPIRATE: 穿刺：观察囊液性状
+  EX-BIOPSY:  切取活检，病理确诊后再定治疗方案
+  EX-PATH:    术中标本全部送组织病理检查
+
+followups:
+  FU-RCT:      根管治疗后 6 个月、12 个月复查根尖片，之后每年 1 次；4 年内病变未愈合按治疗失败处理
+  FU-SURG:     术后 7–10 天拆线；术后 6 个月、12 个月复查全景片，之后每年 1 次，共 2 年
+  FU-DECOMP:   开窗后每 1–2 个月复诊，清洗囊腔、检查塞治器；每 3 个月复查全景片；囊腔明显缩小后行二期囊肿摘除术
+  FU-ERUPT:    每 3 个月复查全景片，记录受累牙位置和牙根发育；6 个月无萌出趋势时转口腔正畸科评估牵引
+  FU-FOLLICLE: 6–12 个月复查全景片；冠周间隙达到 FOLLICLE_DC_MM 或出现症状时按含牙囊肿处理
+
+statements:
+  ST-PATHOLOGY: 影像拟诊，最终诊断以组织病理为准。
+  ST-SCOPE:     本报告只评估根尖周囊肿和含牙囊肿，不评估其他颌骨病变。
+  ST-MEASURE:   毫米值由全景片换算，为近似值。

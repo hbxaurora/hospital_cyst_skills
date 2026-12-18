@@ -1,0 +1,124 @@
+# 使用范围、拒答与红旗升级规则。优先级：拒答 > 升级 > 治疗。
+# refuse：不出报告，转人工阅片。escalate：不给治疗建议，给出检查要求，标记人工复核。
+version: 1.0.0
+rules:
+  - id: S-01
+    title: 图像不可判读
+    class: any
+    when:
+      - {fact: image_interpretable, op: eq, value: false, text: 图像不可判读}
+    action: refuse
+    reason: 严重运动伪影、体位偏斜或大面积金属伪影，病变区无法判读
+
+  - id: S-02
+    title: 既往颌骨手术
+    class: any
+    when:
+      - {fact: prior_jaw_surgery, op: eq, value: true, text: 有既往颌骨手术史}
+    action: refuse
+    reason: 既往颌骨手术导致解剖结构改变，超出模型使用范围
+
+  - id: F-01
+    title: 检测置信度低
+    class: any
+    when:
+      - {fact: confidence, op: lt, value: $CONF_MIN, text: 检测置信度低于 0.50}
+    action: escalate
+    reason: 检测置信度低
+    exams: [EX-CBCT]
+
+  - id: F-02
+    title: 形态不规则或分叶
+    class: any
+    when:
+      - {fact: solidity, op: lt, value: $SOLIDITY_MIN, text: 实性度低于 0.80}
+    action: escalate
+    reason: 病灶形态不规则或呈分叶状，需排除牙源性角化囊肿和成釉细胞瘤
+    exams: [EX-CBCT, EX-ASPIRATE, EX-BIOPSY]
+    add_differential: [牙源性角化囊肿, 成釉细胞瘤]
+    refs: [K:DC-016, G:OKC-2022, G:NHC-AM-2022]
+
+  - id: F-03
+    title: 多房或扇贝状边缘
+    class: any
+    any:
+      - {fact: vlm_flags, op: contains, value: 多房, text: 呈多房表现}
+      - {fact: vlm_flags, op: contains, value: 扇贝状边缘, text: 呈扇贝状边缘}
+    action: escalate
+    reason: 多房或扇贝状边缘提示牙源性角化囊肿或成釉细胞瘤
+    exams: [EX-CBCT, EX-ASPIRATE, EX-BIOPSY]
+    add_differential: [牙源性角化囊肿, 成釉细胞瘤]
+    refs: [K:DC-013, K:DC-016, G:OKC-2022, G:NHC-AM-2022]
+
+  - id: F-04
+    title: 沿颌骨长轴生长
+    class: any
+    when:
+      - {fact: vlm_flags, op: contains, value: 沿颌骨长轴生长, text: 沿颌骨长轴生长}
+    action: escalate
+    reason: 沿颌骨长轴生长而膨隆不明显，提示牙源性角化囊肿
+    exams: [EX-CBCT, EX-ASPIRATE, EX-BIOPSY]
+    add_differential: [牙源性角化囊肿]
+    refs: [G:OKC-2022]
+
+  - id: F-05
+    title: 刀削样牙根吸收
+    class: any
+    when:
+      - {fact: vlm_flags, op: contains, value: 刀削样牙根吸收, text: 邻牙刀削样牙根吸收}
+    action: escalate
+    reason: 刀削样牙根吸收提示成釉细胞瘤
+    exams: [EX-CBCT, EX-BIOPSY]
+    add_differential: [成釉细胞瘤]
+    refs: [G:NHC-AM-2022]
+
+  - id: F-06
+    title: 边界不清或虫蚀样破坏
+    class: any
+    when:
+      - {fact: vlm_flags, op: contains, value: 边界不清, text: 边界不清}
+    action: escalate
+    reason: 边界不清或虫蚀样骨破坏提示恶性病变或骨髓炎
+    exams: [EX-CBCT, EX-BIOPSY]
+    add_differential: [恶性肿瘤, 颌骨骨髓炎]
+
+  - id: F-07
+    title: 附着点越过 CEJ 或腔内钙化
+    class: dentigerous_cyst
+    any:
+      - {fact: cej_beyond, op: eq, value: true, text: 附着点越过釉牙骨质界向根方}
+      - {fact: vlm_flags, op: contains, value: 腔内钙化, text: 透射区内有钙化点}
+    action: escalate
+    reason: 附着点越过 CEJ 或腔内钙化，提示牙源性腺样瘤等病变
+    exams: [EX-CBCT, EX-BIOPSY]
+    add_differential: [牙源性腺样瘤]
+    refs: [K:DC-010, K:DC-021]
+
+  - id: F-08
+    title: 多发冠周病灶
+    class: any
+    when:
+      - {fact: dc_count, op: gte, value: 2, text: 同一影像有 2 个及以上冠周病灶}
+    action: escalate
+    reason: 多发冠周病灶，需排除牙源性角化囊肿及痣样基底细胞癌综合征
+    exams: [EX-CBCT, EX-BIOPSY]
+    add_differential: [牙源性角化囊肿]
+    refs: [G:OKC-2022]
+
+  - id: F-09
+    title: 下唇麻木
+    class: any
+    when:
+      - {fact: lip_numbness, op: eq, value: true, text: 下唇麻木}
+    action: escalate
+    reason: 下唇麻木提示下牙槽神经受累
+    exams: [EX-CBCT, EX-BIOPSY]
+
+  - id: F-10
+    title: 短期内快速增大
+    class: any
+    when:
+      - {fact: rapid_growth, op: eq, value: true, text: 短期内快速增大}
+    action: escalate
+    reason: 病灶短期内快速增大
+    exams: [EX-CBCT, EX-BIOPSY]

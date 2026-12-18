@@ -1,0 +1,52 @@
+# 术语表：报告只用"标准术语"列；"同义词"列用于识别输入，不用于输出。
+- standard: 根尖周囊肿
+  en: radicular cyst
+  synonyms: [根尖囊肿, 根端囊肿, periapical cyst, apical cyst]
+- standard: 残余根尖周囊肿
+  en: residual radicular cyst
+  synonyms: [残余囊肿, 残余根尖囊肿]
+- standard: 侧方根尖周囊肿
+  en: lateral radicular cyst
+  synonyms: [侧方根尖囊肿]
+- standard: 根尖周肉芽肿
+  en: periapical granuloma
+  synonyms: [根尖肉芽肿]
+- standard: 含牙囊肿
+  en: dentigerous cyst
+  synonyms: [滤泡囊肿, follicular cyst]
+- standard: 炎症性含牙囊肿
+  en: inflammatory dentigerous cyst
+  synonyms: []
+- standard: 牙囊扩大
+  en: enlarged dental follicle
+  synonyms: [滤泡间隙增宽, 牙囊增生]
+- standard: 牙源性角化囊肿
+  en: odontogenic keratocyst
+  synonyms: [OKC, 角化囊肿, 牙源性角化囊性瘤]
+- standard: 单囊型成釉细胞瘤
+  en: unicystic ameloblastoma
+  synonyms: [单囊性成釉细胞瘤]
+- standard: 牙源性腺样瘤
+  en: adenomatoid odontogenic tumour
+  synonyms: [AOT]
+- standard: 早期根尖周牙骨质-骨结构不良
+  en: early periapical cemento-osseous dysplasia
+  synonyms: [早期根尖周骨质发育不良, 早期根尖骨水泥质-骨发育异常]
+- standard: 根尖瘢痕
+  en: periapical scar
+  synonyms: [根尖纤维瘢痕]
+- standard: 侧方牙周囊肿
+  en: lateral periodontal cyst
+  synonyms: []
+- standard: 开窗减压术
+  en: decompression / marsupialization
+  synonyms: [开窗术, 袋形术, 减压术]
+- standard: 囊肿摘除术
+  en: enucleation
+  synonyms: [囊肿刮治术, 刮治术]
+- standard: 显微根尖手术
+  en: apical microsurgery
+  synonyms: [根尖切除术, 根尖手术]
+- standard: 釉牙骨质界
+  en: cemento-enamel junction (CEJ)
+  synonyms: []   # 缩写 CEJ 可直接使用

@@ -1,0 +1,15 @@
+# 全局参数。规则引擎只从本文件读取阈值；修改阈值只改这里。
+version: 1.0.0
+params:
+  OPG_MAGNIFICATION:   {value: 1.25, unit: 倍, basis: "全景机水平放大率典型值 1.2–1.3；换机时按设备标定值替换"}
+  PIXEL_SPACING_MM:    {value: null, unit: mm/像素, basis: "按本院全景机 DICOM 头信息填写；未填写时只报告像素值"}
+  RC_CBCT_MM:          {value: 10, unit: mm, basis: "RC-012：多数病变 10–20 mm；≥10 mm 时根尖片常不能显示病变全貌"}
+  LARGE_LESION_MM:     {value: 30, unit: mm, basis: "国内常用开窗减压指征：囊肿最大径 >3 cm；DC-026"}
+  DC_CBCT_MM:          {value: 20, unit: mm, basis: "DC 术前评估下颌管、上颌窦与骨壁厚度"}
+  NEAR_STRUCTURE_MM:   {value: 2,  unit: mm, basis: "全景片上病灶边界距下颌管或上颌窦底 <2 mm 或重叠时，按邻近重要结构处理"}
+  FOLLICLE_NORMAL_MM:  {value: 3,  unit: mm, basis: "正常滤泡间隙 2–3 mm"}
+  FOLLICLE_DC_MM:      {value: 5,  unit: mm, basis: "冠周间隙 >5 mm 时按含牙囊肿处理；DC-014"}
+  PED_AGE_MAX:         {value: 13, unit: 岁, basis: "混合牙列期上限"}
+  CONF_MIN:            {value: 0.50, unit: 概率, basis: "低于此值不出治疗建议；在开发集上校准"}
+  SOLIDITY_MIN:        {value: 0.80, unit: 比值, basis: "低于此值提示分叶或不规则形态；在开发集上校准"}
+  CEJ_OFFSET_MAX_PX:   {value: 15, unit: 像素, basis: "附着点距 CEJ 超过此值视为越过 CEJ；按像素间距换算后在开发集上校准"}

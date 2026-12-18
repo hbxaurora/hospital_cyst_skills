@@ -1,0 +1,77 @@
+{
+  "findings": [
+    {
+      "lesion_id": "L1",
+      "text": "右上颌中切牙根尖区类圆形透射影，最大径约 12.0 mm，边界清楚。",
+      "evidence": [
+        "M:related_teeth_fdi",
+        "M:max_diameter_mm",
+        "V:border"
+      ]
+    }
+  ],
+  "criteria_checklist": [
+    {
+      "lesion_id": "L1",
+      "criterion": "病灶位于患牙根尖区",
+      "source": "K:RC-003",
+      "value": "M:rc_position=apical",
+      "result": "符合"
+    },
+    {
+      "lesion_id": "L1",
+      "criterion": "圆形或卵圆形、边界清楚、皮质化边缘",
+      "source": "K:RC-011",
+      "value": "V:border=清楚",
+      "result": "符合"
+    },
+    {
+      "lesion_id": "L1",
+      "criterion": "病因牙为失活牙",
+      "source": "K:RC-020a",
+      "value": "C:pulp_vitality=negative",
+      "result": "符合"
+    }
+  ],
+  "impression": [
+    {
+      "lesion_id": "L1",
+      "diagnosis": "根尖周囊肿（影像拟诊）",
+      "differential": [
+        "根尖周肉芽肿"
+      ],
+      "evidence": [
+        "K:RC-015",
+        "K:RC-021"
+      ]
+    }
+  ],
+  "recommendations": [
+    {
+      "lesion_id": "L1",
+      "tx": "TX-RC-RCT",
+      "option": "根管治疗，按 FU-RCT 复查",
+      "rule_ids": [
+        "R-RC-01"
+      ],
+      "conditions": []
+    }
+  ],
+  "further_exams": [
+    "CBCT"
+  ],
+  "missing_info": [],
+  "escalation": {
+    "needed": false,
+    "reason": ""
+  },
+  "refusal": {
+    "refused": false,
+    "reason": ""
+  },
+  "statements": [
+    "影像拟诊，最终诊断以组织病理为准。",
+    "本报告只评估根尖周囊肿和含牙囊肿，不评估其他颌骨病变。",
+    "毫米值由全景片换算，为近似值。"
+  ]
+}

@@ -1,0 +1,158 @@
+# 根尖周囊肿（RC）治疗路径规则。
+# 条件语法：when = 全部满足；any = 任一满足。值以 $ 开头时读取 03_measurement/params.yaml。
+# 事实缺失时，规则引擎把该条件转为"若……"写入建议条件，并把对应问题加入 need_info。
+# ram：适宜 / 不确定（RAND/UCLA 适宜性分类）。priority 越小越先列出。
+version: 1.0.0
+rules:
+  - id: R-RC-BASE
+    title: RC 通用要求
+    class: radicular_cyst
+    priority: 0
+    when: []
+    exams: [EX-PULP, EX-PA]
+    add_differential: [根尖周肉芽肿]
+    forbid: [XX-DRUG-ONLY, XX-EXT-ONLY, XX-RESECTION]
+    need_info: [pulp_vitality, tooth_restorable, prior_rct, symptomatic]
+    statements: [ST-PATHOLOGY, ST-SCOPE]
+    refs: [K:RC-010, K:RC-015, K:RC-021, K:RC-025, K:RC-027]
+
+  - id: R-RC-VITAL
+    title: 患牙为活髓牙，不按 RC 处理
+    class: radicular_cyst
+    priority: 1
+    when:
+      - {fact: pulp_vitality, op: eq, value: positive, text: 牙髓活力测试阳性}
+    action: escalate
+    reason: 患牙为活髓牙，不符合根尖周囊肿的必要条件；需排除早期根尖周牙骨质-骨结构不良及非牙源性病变
+    exams: [EX-CBCT]
+    add_differential: [早期根尖周牙骨质-骨结构不良]
+    forbid: [XX-RCT-VITAL]
+    refs: [K:RC-020a, K:RC-022]
+
+  - id: R-RC-RESIDUAL
+    title: 缺牙区病灶，按残余囊肿处理
+    class: radicular_cyst
+    priority: 2
+    when:
+      - {fact: edentulous_site, op: eq, value: true, text: 病灶位于缺牙区}
+    recommend:
+      - {tx: TX-RESIDUAL-ENUC, ram: 适宜, rank: 1}
+    exams: [EX-CBCT]
+    need_info: [extraction_history]
+    add_differential: [残余根尖周囊肿]
+    refs: [K:RC-013, K:RC-027]
+
+  - id: R-RC-01
+    title: 可修复、未做根管治疗、非大型病灶
+    class: radicular_cyst
+    priority: 10
+    when:
+      - {fact: edentulous_site, op: eq, value: false, text: 病灶与在位牙相关}
+      - {fact: pulp_vitality, op: eq, value: negative, text: 牙髓活力测试阴性}
+      - {fact: tooth_restorable, op: eq, value: true, text: 患牙可修复}
+      - {fact: prior_rct, op: eq, value: false, text: 患牙未做过根管治疗}
+      - {fact: max_diameter_mm, op: lt, value: $LARGE_LESION_MM, text: 病灶最大径小于 30 mm}
+    recommend:
+      - {tx: TX-RC-RCT, ram: 适宜, rank: 1}
+    forbid: [XX-OBSERVE]
+    refs: [K:RC-025, K:RC-026, G:ESE-2023]
+
+  - id: R-RC-02
+    title: 可修复、未做根管治疗、大型病灶
+    class: radicular_cyst
+    priority: 11
+    when:
+      - {fact: edentulous_site, op: eq, value: false, text: 病灶与在位牙相关}
+      - {fact: pulp_vitality, op: eq, value: negative, text: 牙髓活力测试阴性}
+      - {fact: tooth_restorable, op: eq, value: true, text: 患牙可修复}
+      - {fact: prior_rct, op: eq, value: false, text: 患牙未做过根管治疗}
+      - {fact: max_diameter_mm, op: gte, value: $LARGE_LESION_MM, text: 病灶最大径不小于 30 mm}
+    recommend:
+      - {tx: TX-RC-RCT-ENUC, ram: 适宜, rank: 1}
+      - {tx: TX-RC-RCT, ram: 不确定, rank: 2}
+    exams: [EX-CBCT]
+    forbid: [XX-OBSERVE]
+    refs: [K:RC-025, K:RC-026, G:ESE-2023, G:NHC-2022]
+
+  - id: R-RC-02N
+    title: 大型病灶且邻近下颌管或上颌窦
+    class: radicular_cyst
+    priority: 9
+    when:
+      - {fact: edentulous_site, op: eq, value: false, text: 病灶与在位牙相关}
+      - {fact: max_diameter_mm, op: gte, value: $LARGE_LESION_MM, text: 病灶最大径不小于 30 mm}
+      - {fact: near_vital_structure, op: eq, value: true, text: 病灶邻近下颌管或上颌窦}
+    recommend:
+      - {tx: TX-RC-DECOMP, ram: 适宜, rank: 1}
+    exams: [EX-CBCT]
+    refs: [K:RC-025, G:NHC-2022]
+
+  - id: R-RC-03
+    title: 根管治疗后病变持续
+    class: radicular_cyst
+    priority: 13
+    when:
+      - {fact: edentulous_site, op: eq, value: false, text: 病灶与在位牙相关}
+      - {fact: tooth_restorable, op: eq, value: true, text: 患牙可修复}
+      - {fact: prior_rct, op: eq, value: true, text: 患牙已做过根管治疗}
+      - {fact: persistent_after_rct, op: eq, value: true, text: 根管治疗后病变持续或增大}
+    recommend:
+      - {tx: TX-RC-RETX, ram: 适宜, rank: 1}
+      - {tx: TX-RC-APSURG, ram: 适宜, rank: 2, condition: 根管再治疗不可行或再治疗后病变仍持续}
+    exams: [EX-CBCT]
+    forbid: [XX-OBSERVE]
+    refs: [K:RC-026, G:ESE-2023]
+
+  - id: R-RC-04
+    title: 根管治疗后病变缩小
+    class: radicular_cyst
+    priority: 14
+    when:
+      - {fact: edentulous_site, op: eq, value: false, text: 病灶与在位牙相关}
+      - {fact: prior_rct, op: eq, value: true, text: 患牙已做过根管治疗}
+      - {fact: persistent_after_rct, op: eq, value: false, text: 与既往影像相比病变缩小}
+    recommend:
+      - {tx: TX-RC-OBSERVE, ram: 适宜, rank: 1}
+    refs: [K:RC-023, K:RC-026, G:ESE-2023]
+
+  - id: R-RC-05
+    title: 患牙不可修复
+    class: radicular_cyst
+    priority: 15
+    when:
+      - {fact: edentulous_site, op: eq, value: false, text: 病灶与在位牙相关}
+      - {fact: tooth_restorable, op: eq, value: false, text: 患牙不可修复}
+    recommend:
+      - {tx: TX-RC-EXT-ENUC, ram: 适宜, rank: 1}
+    refs: [K:RC-025, K:RC-027]
+
+  - id: R-RC-RCTHIST
+    title: 有根管治疗史时列根尖瘢痕
+    class: radicular_cyst
+    priority: 20
+    when:
+      - {fact: prior_rct, op: eq, value: true, text: 患牙已做过根管治疗}
+    add_differential: [根尖瘢痕]
+    refs: [K:RC-023]
+
+  - id: R-RC-LATERAL
+    title: 侧方型病灶
+    class: radicular_cyst
+    priority: 21
+    when:
+      - {fact: rc_position, op: eq, value: lateral, text: 病灶位于牙根侧方}
+    add_differential: [侧方牙周囊肿]
+    exams: [EX-PERIO]
+    refs: [K:RC-003, K:RC-014, K:RC-024]
+
+  - id: R-RC-CBCT
+    title: RC 需 CBCT 的情况
+    class: radicular_cyst
+    priority: 22
+    any:
+      - {fact: max_diameter_mm, op: gte, value: $RC_CBCT_MM, text: 病灶最大径不小于 10 mm}
+      - {fact: related_teeth_count, op: gte, value: 2, text: 病灶累及 2 颗及以上牙}
+      - {fact: near_vital_structure, op: eq, value: true, text: 病灶邻近下颌管或上颌窦}
+    exams: [EX-CBCT]
+    statements: [ST-MEASURE]
+    refs: [K:RC-012, G:T/CHSA-008-2020]

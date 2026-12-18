@@ -1,0 +1,294 @@
+# RC 知识条目（K 层）。来源：本院资料 RC AI 版；已统一术语、改为正式出处、增加适用阶段字段；RC-020 拆为 a/b 两条。
+# stage：影像 = 影像报告阶段可用；治疗 = 治疗建议阶段可用；全部 = 各阶段可用；病理 = 仅病理阶段可用。
+- chunk_id: RC-001
+  layer: K
+  module: 定义
+  stage: 全部
+  text_zh: 根尖周囊肿是与失活牙牙根相关的炎症性牙源性囊肿。
+  text_en: A radicular cyst is an inflammatory odontogenic cyst related to the root of a non-vital tooth.
+  source:
+  - WHO 2022 头颈肿瘤分类（第5版）, pp.567-568
+  verified_by: null
+  verified_date: null
+- chunk_id: RC-002
+  layer: K
+  module: 相关术语
+  stage: 全部
+  text_zh: Periapical cyst 和 apical cyst 可作为可接受术语；病因牙拔除后仍残留于颌骨内的病变可称为残余根尖周囊肿。
+  text_en: Periapical cyst and apical cyst are acceptable terms. The term residual radicular cyst is used when the cyst remains after extraction of the causal tooth.
+  source:
+  - WHO 2022 头颈肿瘤分类（第5版）, pp.567-568
+  verified_by: null
+  verified_date: null
+- chunk_id: RC-003
+  layer: K
+  module: 部位
+  stage: 全部
+  text_zh: 病变通常位于牙根尖区；若炎症与侧支根管或牙周/牙髓来源有关，可在牙根侧方形成侧方根尖周囊肿。
+  text_en: The lesion usually occurs at the root apex. A lateral form may occur along the lateral root surface when inflammation is related to a lateral canal or periodontal/pulpal source.
+  source:
+  - WHO 2022 头颈肿瘤分类（第5版）, pp.567-568
+  - Neville 口腔颌面病理学 第5版, pp.126-127
+  verified_by: null
+  verified_date: null
+- chunk_id: RC-004
+  layer: K
+  module: 常见部位
+  stage: 全部
+  text_zh: WHO 分类指出，上颌前牙区较常见，其次为下颌磨牙区。
+  text_en: WHO notes that the anterior maxilla is a frequent site, followed by the lower molar area.
+  source:
+  - WHO 2022 头颈肿瘤分类（第5版）, pp.567-568
+  verified_by: null
+  verified_date: null
+- chunk_id: RC-005
+  layer: K
+  module: 病因
+  stage: 全部
+  text_zh: 常见病因为牙髓坏死后失活牙根尖区的慢性炎症，通常与龋病导致的牙髓坏死有关。
+  text_en: The usual cause is chronic inflammation at the apex of a non-vital tooth after pulpal necrosis, commonly following dental caries.
+  source:
+  - WHO 2022 头颈肿瘤分类（第5版）, pp.567-568
+  verified_by: null
+  verified_date: null
+- chunk_id: RC-006
+  layer: K
+  module: 发病机制
+  stage: 全部
+  text_zh: 炎症刺激可诱导 Malassez 上皮剩余增殖；囊腔内液体积聚及渗透压作用可促进囊腔扩大，并导致周围骨吸收。
+  text_en: Inflammatory stimulation can induce epithelial rests of Malassez to proliferate. Fluid accumulation and osmotic effects contribute to cystic enlargement and peripheral bone resorption.
+  source:
+  - WHO 2022 头颈肿瘤分类（第5版）, pp.567-568
+  - Neville 口腔颌面病理学 第5版, pp.126-127
+  verified_by: null
+  verified_date: null
+- chunk_id: RC-007
+  layer: K
+  module: 生长特点
+  stage: 全部
+  text_zh: 多数根尖周囊肿生长缓慢，不一定形成巨大病变；但部分病例仍可增大。
+  text_en: Most periapical cysts enlarge slowly and do not necessarily become large; however, larger lesions can occur.
+  source:
+  - Neville 口腔颌面病理学 第5版, pp.126-127
+  verified_by: null
+  verified_date: null
+- chunk_id: RC-008
+  layer: K
+  module: 临床表现
+  stage: 全部
+  text_zh: 许多病例无明显症状，常在影像检查中发现；若发生急性炎症加重或病变较大，可出现临床症状。
+  text_en: Many cases are asymptomatic and discovered on radiographs. Symptoms may appear when acute inflammation occurs or when the lesion becomes large.
+  source:
+  - WHO 2022 头颈肿瘤分类（第5版）, pp.567-568
+  - Neville 口腔颌面病理学 第5版, pp.126-127
+  verified_by: null
+  verified_date: null
+- chunk_id: RC-009
+  layer: K
+  module: 症状
+  stage: 全部
+  text_zh: 可能出现肿胀、既往牙痛或脓肿病史、轻度敏感或继发炎症急性发作。
+  text_en: Possible symptoms include swelling, history of dental pain or abscess, mild tenderness, or secondary inflammatory exacerbation.
+  source:
+  - WHO 2022 头颈肿瘤分类（第5版）, pp.567-568
+  - Neville 口腔颌面病理学 第5版, pp.126-127
+  verified_by: null
+  verified_date: null
+- chunk_id: RC-010
+  layer: K
+  module: 牙髓活力
+  stage: 全部
+  text_zh: 病因牙通常为失活牙，对冷热或电活力测试可无反应。
+  text_en: The causal tooth is non-vital and may not respond to thermal or electric pulp testing.
+  source:
+  - WHO 2022 头颈肿瘤分类（第5版）, pp.567-568
+  - Neville 口腔颌面病理学 第5版, pp.126-127
+  verified_by: null
+  verified_date: null
+- chunk_id: RC-011
+  layer: K
+  module: 影像形态
+  stage: 影像
+  text_zh: 典型影像表现为根尖区圆形或卵圆形、边界清楚且可见皮质化边缘的透射影。
+  text_en: A typical lesion appears as a round or oval, well-demarcated, corticated radiolucency at the root apex.
+  source:
+  - WHO 2022 头颈肿瘤分类（第5版）, pp.567-568
+  - Neville 口腔颌面病理学 第5版, pp.126-127
+  verified_by: null
+  verified_date: null
+- chunk_id: RC-012
+  layer: K
+  module: 大小
+  stage: 影像
+  text_zh: WHO 分类描述许多病变直径约为 10-20 mm，但也可出现更大病变。
+  text_en: WHO describes many lesions as approximately 10-20 mm in diameter, although larger examples may occur.
+  source:
+  - WHO 2022 头颈肿瘤分类（第5版）, pp.567-568
+  verified_by: null
+  verified_date: null
+- chunk_id: RC-013
+  layer: K
+  module: 残余囊肿影像
+  stage: 影像
+  text_zh: 残余根尖周囊肿位于既往拔牙区，可表现为无牙牙槽嵴内皮质化边缘的透射影。
+  text_en: Residual radicular cysts are located at a previous extraction site and may appear as corticated radiolucencies within the edentulous alveolar ridge.
+  source:
+  - WHO 2022 头颈肿瘤分类（第5版）, pp.567-568
+  - Neville 口腔颌面病理学 第5版, pp.126-127
+  verified_by: null
+  verified_date: null
+- chunk_id: RC-014
+  layer: K
+  module: 侧方根尖周囊肿影像
+  stage: 影像
+  text_zh: 侧方根尖周囊肿可表现为牙根侧方局限性透射影，影像上可类似侧方牙周囊肿。
+  text_en: A lateral radicular cyst may appear as a discrete lateral radiolucency adjacent to the root and can mimic a lateral periodontal cyst.
+  source:
+  - Neville 口腔颌面病理学 第5版, pp.126-127
+  - Neville 第5版 附录 单房透射影, pp.925-926
+  verified_by: null
+  verified_date: null
+- chunk_id: RC-015
+  layer: K
+  module: 影像诊断局限
+  stage: 影像
+  text_zh: 单凭影像不能可靠地区分根尖周囊肿与根尖周肉芽肿；病变大小或形态不能作为确定性诊断标准。
+  text_en: Imaging alone cannot reliably distinguish a periapical cyst from a periapical granuloma; lesion size or shape is not a definitive diagnostic criterion.
+  source:
+  - Neville 口腔颌面病理学 第5版, pp.126-127
+  verified_by: null
+  verified_date: null
+- chunk_id: RC-016
+  layer: K
+  module: 牙根吸收与扩展
+  stage: 影像
+  text_zh: 可见牙根吸收；较大病变可造成肿胀，或导致邻牙移位、松动。
+  text_en: Root resorption may be seen, and larger lesions can cause swelling or displacement/mobility of adjacent teeth.
+  source:
+  - Neville 口腔颌面病理学 第5版, pp.126-127
+  verified_by: null
+  verified_date: null
+- chunk_id: RC-017
+  layer: K
+  module: 组织病理核心
+  stage: 病理
+  text_zh: 囊肿通常由非角化复层鳞状上皮衬里，并具有炎性纤维结缔组织囊壁。
+  text_en: The cyst is lined by non-keratinized stratified squamous epithelium and has an inflamed fibrous connective tissue wall.
+  source:
+  - WHO 2022 头颈肿瘤分类（第5版）, pp.567-568
+  - Neville 口腔颌面病理学 第5版, pp.126-127
+  verified_by: null
+  verified_date: null
+- chunk_id: RC-018
+  layer: K
+  module: 组织学细节
+  stage: 病理
+  text_zh: 上皮衬里可增生并呈弓形样改变；可见 Rushton 小体、黏液细胞、小灶角化、泡沫细胞及胆固醇裂隙等表现。
+  text_en: The epithelial lining may be hyperplastic and can show an arcading pattern. Rushton bodies, mucous cells, keratinized foci, foam cells, and cholesterol clefts may be encountered.
+  source:
+  - WHO 2022 头颈肿瘤分类（第5版）, pp.567-568
+  - Neville 口腔颌面病理学 第5版, pp.126-127
+  verified_by: null
+  verified_date: null
+- chunk_id: RC-019
+  layer: K
+  module: 细胞学与分子病理
+  stage: 病理
+  text_zh: 细胞学并非常规诊断核心；WHO 指出该病变的诊断性分子病理目前无临床相关性。
+  text_en: Cytology is not central to routine diagnosis. WHO indicates that diagnostic molecular pathology is not clinically relevant for this entity.
+  source:
+  - WHO 2022 头颈肿瘤分类（第5版）, pp.567-568
+  verified_by: null
+  verified_date: null
+- chunk_id: RC-020a
+  layer: K
+  module: 必要诊断特征
+  stage: 全部
+  text_zh: 病因牙为失活牙，是根尖周囊肿的必要诊断条件之一。
+  text_en: The causative tooth is non-vital.
+  source: &id001
+  - WHO 2022 头颈肿瘤分类（第5版）, pp.567-568
+  verified_by: null
+  verified_date: null
+- chunk_id: RC-020b
+  layer: K
+  module: 必要诊断特征
+  stage: 病理
+  text_zh: 囊壁衬里为非角化上皮，是根尖周囊肿的必要病理特征。
+  text_en: The cyst is lined by non-keratinizing epithelium.
+  source: *id001
+  verified_by: null
+  verified_date: null
+- chunk_id: RC-021
+  layer: K
+  module: 鉴别诊断：根尖周肉芽肿
+  stage: 全部
+  text_zh: 根尖周肉芽肿是主要鉴别诊断，因为其同样可表现为根尖区透射影，并与失活牙相关。
+  text_en: Periapical granuloma is a major differential diagnosis because it can show a similar periapical radiolucency and is also associated with a non-vital tooth.
+  source:
+  - Neville 口腔颌面病理学 第5版, pp.126-127
+  - Neville 第5版 附录 单房透射影, pp.925-926
+  verified_by: null
+  verified_date: null
+- chunk_id: RC-022
+  layer: K
+  module: 鉴别诊断：早期根尖周牙骨质-骨结构不良
+  stage: 全部
+  text_zh: 早期根尖周牙骨质-骨结构不良可表现为根尖区透射影，但相关牙通常为活髓牙。
+  text_en: Early periapical cemento-osseous dysplasia may appear as a periapical radiolucency, but the involved teeth are typically vital.
+  source:
+  - Neville 第5版 附录 单房透射影, pp.925-926
+  verified_by: null
+  verified_date: null
+- chunk_id: RC-023
+  layer: K
+  module: 鉴别诊断：根尖瘢痕
+  stage: 全部
+  text_zh: 根尖瘢痕可与已行根管治疗的牙相关，尤其在曾有骨皮质破坏的区域。
+  text_en: A periapical scar may occur in relation to an endodontically treated tooth, especially where cortical destruction has occurred.
+  source:
+  - Neville 第5版 附录 单房透射影, pp.925-926
+  verified_by: null
+  verified_date: null
+- chunk_id: RC-024
+  layer: K
+  module: 鉴别诊断：侧方牙周囊肿
+  stage: 全部
+  text_zh: 对牙根侧方透射影，应评估牙髓活力及牙周状态，因为侧方根尖周囊肿可类似发育性侧方牙周囊肿。
+  text_en: For lateral radiolucencies, pulp vitality and periodontal status should be assessed because lateral radicular cysts may mimic developmental lateral periodontal cysts.
+  source:
+  - Neville 口腔颌面病理学 第5版, pp.126-127
+  - Neville 第5版 附录 单房透射影, pp.925-926
+  verified_by: null
+  verified_date: null
+- chunk_id: RC-025
+  layer: K
+  module: 治疗原则
+  stage: 治疗
+  text_zh: 治疗应去除炎症来源，包括治疗或拔除病因牙；必要时可行囊肿摘除。
+  text_en: Management should remove the inflammatory source by treating or extracting the causative tooth; cyst enucleation may be performed when indicated.
+  source:
+  - WHO 2022 头颈肿瘤分类（第5版）, pp.567-568
+  verified_by: null
+  verified_date: null
+- chunk_id: RC-026
+  layer: K
+  module: 根管与外科处理
+  stage: 治疗
+  text_zh: 部分根尖囊性病变可对根管治疗有反应，而持续存在的真性囊肿可能需要根尖外科处理；常规区分“袋状囊肿”和“真性囊肿”通常实际意义有限。
+  text_en: Some periapical cystic lesions may respond to endodontic treatment, whereas persistent true cystic lesions may require periapical surgery; routine subdivision is usually impractical.
+  source:
+  - Neville 口腔颌面病理学 第5版, pp.126-127
+  verified_by: null
+  verified_date: null
+- chunk_id: RC-027
+  layer: K
+  module: 预后
+  stage: 治疗
+  text_zh: 去除病因并进行适当囊肿处理后，复发并不常见；单纯拔牙后仍可能形成或残留残余囊肿。
+  text_en: After removal of the cause and appropriate cyst management, recurrence is uncommon. Residual cyst formation can follow extraction alone.
+  source:
+  - WHO 2022 头颈肿瘤分类（第5版）, pp.567-568
+  - Neville 口腔颌面病理学 第5版, pp.126-127
+  verified_by: null
+  verified_date: null
